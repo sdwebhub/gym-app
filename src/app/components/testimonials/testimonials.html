@@ -1,0 +1,37 @@
+<!-- <div class="testimonial-section">
+  <h2 class="section-title">What Our Clients Say</h2>
+
+  <div class="testimonial-carousel">
+    <div class="testimonial-card" *ngFor="let t of testimonials">
+      <img [src]="t.image" alt="{{t.name}}" class="avatar" />
+      <h3>{{t.name}}</h3>
+      <p class="role">{{t.role}}</p>
+      
+      <p class="message">“{{t.message}}”</p>
+
+      <div class="stars">
+        <ng-container *ngFor="let star of getStars(t.rating)">
+          <span class="star">⭐</span>
+        </ng-container>
+      </div>
+    </div>
+  </div>
+</div> -->
+
+<div class="carousel-container">
+  <div class="carousel">
+    <div
+      class="carousel-item"
+      *ngFor="let t of testimonials; let i = index"
+      [style.transform]="
+        'rotateY(' + (i * (360 / testimonials.length)) + 'deg) translateZ(400px)'
+      "
+    >
+      <div class="testimonial-card" appAnimateOnScroll="fade-in-up">
+        <p>"{{ t.text }}"</p>
+        <h4>- {{ t.name }}</h4>
+      </div>
+    </div>
+  </div>
+</div>
+

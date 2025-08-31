@@ -1,0 +1,25 @@
+.programs {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #111;
+  color: #fff;
+
+  .program-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .card {
+    background: #1a1a1a;
+    padding: 1.5rem;
+    border-radius: 12px;
+    transition: transform 0.3s;
+    img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    &:hover { transform: translateY(-10px); }
+  }
+}

@@ -1,0 +1,32 @@
+.pricing {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #111;
+  color: #fff;
+
+  .plans {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .plan {
+    background: #1a1a1a;
+    padding: 2rem;
+    border-radius: 12px;
+    width: 250px;
+    transition: 0.3s;
+    .price { font-size: 1.5rem; margin: 1rem 0; }
+    button {
+      background: #ffcc00;
+      border: none;
+      padding: 0.5rem 1.5rem;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    &:hover { transform: scale(1.05); }
+  }
+
+  .highlight { border: 2px solid #ffcc00; }
+}
